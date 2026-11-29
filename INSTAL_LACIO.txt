@@ -1,0 +1,17 @@
+FINANCES — Instal·lació gratuïta a l’iPhone
+
+1. Descomprimeix el ZIP. Crea un compte gratuït a https://github.com si no en tens.
+2. Crea un repositori públic anomenat finances (New repository). Pots marcar Add a README.
+3. A la pàgina del repositori, Add file > Upload files. Puja tots els fitxers d’aquesta carpeta, no la carpeta sencera. Commit changes. No hi pugis mai còpies de les teves dades financeres.
+4. Settings > Pages > Build and deployment > Source: Deploy from a branch. Branch: main, / (root). Save.
+5. Quan es publiqui, obre l’adreça indicada a Pages (normalment https://EL-TEU-USUARI.github.io/finances/) amb Safari a l’iPhone.
+6. Compartir > Afegir a la pantalla d’inici > Obrir com a app web (si apareix) > Afegir.
+7. Obre l’app instal·lada amb Internet una primera vegada. Prova que s’obre en mode avió abans de dependre de l’ús offline.
+
+No cal cap subscripció. El codi del repositori és públic, però les dades que introdueixis es desen al dispositiu, no al repositori. No hi ha serveis externs de dades ni connexió bancària. El servei d’allotjament gratuït està subjecte a les condicions del proveïdor.
+
+Fes còpies JSON sovint des d’Ajustos. La còpia conté dades financeres sense xifrar; desa-la en un lloc privat. Importar una còpia reemplaça les dades actuals. Les dades no se sincronitzen entre dispositius o entre diferents adreces web. Si canvies de dispositiu, exporta i importa la còpia. Esborrar dades de Safari, perdre l’iPhone o polítiques d’emmagatzematge poden fer desaparèixer les dades locals.
+
+Per provar l’app a l’ordinador, obre index.html en un navegador modern. L’ús offline instal·lable requereix HTTPS (o localhost); l’obertura directa del fitxer no és la instal·lació a l’iPhone.
+
+Documentació: https://docs.github.com/en/pages/quickstart
